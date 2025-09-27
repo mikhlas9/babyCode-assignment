@@ -340,7 +340,7 @@ const IELTSHomepage = () => {
                 </div>
 
                 <blockquote className="text-slate-200 leading-relaxed text-lg italic group-hover:text-white transition-colors duration-300">
-                  "{testimonial.text}"
+                  &quot;{testimonial.text}&quot;
                 </blockquote>
 
                 <div className="mt-6 pt-6 border-t border-white/10">
